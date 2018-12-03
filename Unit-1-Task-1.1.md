@@ -1,7 +1,3 @@
 # Derek Peacock - Independent Study
-## Unit 1 Task 1.1 Documentation
-### Description
-### Algorithm
-### Class Diagram
-### Test Plan
-### Screen Shots
+## Module CO452 Program Concepts
+### Due in on 22nd January 2019
