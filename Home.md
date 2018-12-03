@@ -1,2 +1,7 @@
 # Derek Peacock - Independent Study
-## Task 1.1 Documentation
+## Unit 1 Task 1.1 Documentation
+### Description
+### Algorithm
+### Class Diagram
+### Test Plan
+### Screen Shots
